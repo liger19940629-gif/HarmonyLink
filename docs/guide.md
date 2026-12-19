@@ -1,6 +1,6 @@
 # 鸿蒙/安卓多屏协同 · 从第一根数据线到平板副屏
 
-[返回下载页](../README.md)　·　[3.8.3 普通版 EXE 下载](https://github.com/liger19940629-gif/HarmonyLink/releases/download/v3.8.3/HarmonyLink-3.8.3-Standard-Win64.exe)　·　[4.4.3 扩展屏版 EXE 下载](https://github.com/liger19940629-gif/HarmonyLink/releases/download/v4.4.3/HarmonyLink-4.4.3-Extended-Win64.exe)
+[返回下载页](../README.md)　·　[3.8.3 普通版 EXE 下载](https://github.com/liger19940629-gif/HarmonyLink/releases/download/v3.8.3/HarmonyLink-3.8.3-Standard-Win64.exe)　·　[4.4.3 扩展屏版 EXE 下载](https://github.com/liger19940629-gif/HarmonyLink/releases/download/v4.4.3/HarmonyLink-4.4.3-Extended-Win64.exe)　·　[下载图文手册 PDF](../HarmonyLink-Guide.pdf)
 
 [百度网盘](https://pan.baidu.com/s/1Pox8N7j4uK3cxpjfhChAag?pwd=1994)（提取码 `1994`）　·　[夸克网盘](https://pan.quark.cn/s/cd01d6ff6b92)。网盘通常最先更新。**免费下载，前 10 个自然日免费试用，第 11 天起需付费激活。** 同一份订单最多 3 台电脑，两版授权通用。非官方、非开源，适用于 64 位 Windows 10 / 11。安装包未签名，请先[核验文件](#install)。
 

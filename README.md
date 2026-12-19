@@ -6,7 +6,7 @@
 
 **免费下载，前 10 个自然日免费试用，第 11 天起需付费激活。** 一单最多 3 台电脑，普通版和扩展屏版永久授权通用。这里发布 Windows 安装包的下载入口与教程，不是软件源码仓库。
 
-[3.8.3 完整功能](docs/3.8.3.md)　·　[4.4.3 完整功能](docs/4.4.3.md)　·　[从零开始连接](docs/guide.md)　·　[核对 SHA-256](SHA256SUMS.txt)　·　[常见问题](docs/guide.md#faq)
+[3.8.3 完整功能](docs/3.8.3.md)　·　[4.4.3 完整功能](docs/4.4.3.md)　·　[从零开始连接](docs/guide.md)　·　[下载 PDF 手册](HarmonyLink-Guide.pdf)　·　[核对 SHA-256](SHA256SUMS.txt)　·　[常见问题](docs/guide.md#faq)
 
 [普通版 GitHub 发布页](https://github.com/liger19940629-gif/HarmonyLink/releases/tag/v3.8.3)　·　[扩展屏版 GitHub 发布页](https://github.com/liger19940629-gif/HarmonyLink/releases/tag/v4.4.3)　·　[直接看平板副屏教程](docs/guide.md#display)
 
