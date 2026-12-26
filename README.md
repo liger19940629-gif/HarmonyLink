@@ -2,6 +2,8 @@
 
 在一台 Windows 电脑上操作华为和安卓手机，给其中一台打中文，把另一台的照片传过来。手边有平板，还能拿它做第二块 Windows 屏幕。
 
+[▶ 59 秒功能演示｜两部手机同时投屏，平板独立扩展桌面](https://github.com/user-attachments/assets/d268e6aa-1d7a-4e60-9fb3-8d6068fbe48a)　·　[下载 1080p 横屏原片](https://github.com/liger19940629-gif/HarmonyLink/releases/download/v4.5.0/HarmonyLink-Demo-1080p.mp4)
+
 ## 独立安装版 · 3.9.0 / 4.5.0
 
 **[下载普通版 3.9.0 · 手机投屏](https://github.com/liger19940629-gif/HarmonyLink/releases/download/v3.9.0/HarmonyLink-3.9.0-Standard-Win64.exe)**　｜　**[下载扩展屏版 4.5.0 · 含平板副屏](https://github.com/liger19940629-gif/HarmonyLink/releases/download/v4.5.0/HarmonyLink-4.5.0-Extended-Win64.exe)**
