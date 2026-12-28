@@ -42,7 +42,9 @@
 
 独立版一单最多 3 台电脑，普通版和扩展屏版永久授权通用。这里是 Windows 安装包和教程的发布页，不是软件源码仓库。
 
-[普通版操作图解](docs/3.8.3.md)　·　[扩展屏版操作图解](docs/4.4.3.md)　·　[从零开始连接](docs/guide.md)　·　[下载 PDF 手册](HarmonyLink-Guide.pdf)　·　[核对 SHA-256](SHA256SUMS.txt)　·　[常见问题](docs/guide.md#faq)
+[4.6.0 使用教程](docs/guide.md)　·　[随手台和截屏取字](docs/guide.md#new460)　·　[安卓无线配对](docs/guide.md#pair460)　·　[流畅度对照](docs/guide.md#measure460)　·　[核对 SHA-256](SHA256SUMS.txt)　·　[常见问题](docs/guide.md#faq)
+
+历史操作图解：[3.8.3 普通版](docs/3.8.3.md)　·　[4.4.3 扩展屏版](docs/4.4.3.md)　·　[旧版 PDF 手册](HarmonyLink-Guide.pdf)。其中的文件名和校验值对应旧版，升级请用页首的安装包。
 
 [普通版 GitHub 发布页](https://github.com/liger19940629-gif/HarmonyLink/releases/tag/v3.9.0)　·　[扩展屏版 GitHub 发布页](https://github.com/liger19940629-gif/HarmonyLink/releases/tag/v4.6.0)　·　[直接看平板副屏教程](docs/guide.md#display)
 
@@ -54,7 +56,7 @@
 
 | 你的需求 | 选一个版本 | GitHub 下载 |
 | --- | --- | --- |
-| 手机 → 电脑。投屏、鼠标键盘控制、相册和文件互传 | **[3.9.0 普通版](docs/3.8.3.md)** · 66.0 MiB | [3.9.0 安装包](https://github.com/liger19940629-gif/HarmonyLink/releases/download/v3.9.0/HarmonyLink-3.9.0-Standard-Win64.exe) |
+| 手机 → 电脑。投屏、鼠标键盘控制、相册和文件互传 | **[3.9.0 普通版](docs/guide.md#usb)** · 66.0 MiB | [3.9.0 安装包](https://github.com/liger19940629-gif/HarmonyLink/releases/download/v3.9.0/HarmonyLink-3.9.0-Standard-Win64.exe) |
 | 手机协同、随手台、截屏取字，另支持电脑 → 平板扩展或镜像 | **[4.6.0 扩展屏版](https://github.com/liger19940629-gif/HarmonyLink/releases/tag/v4.6.0)** · 408.7 MiB | [4.6.0 安装包](https://github.com/liger19940629-gif/HarmonyLink/releases/download/v4.6.0/HarmonyLink-4.6.0-Extended-Win64.exe) |
 
 本次 4.6.0 完整安装包以 GitHub 发行页为准。英文文件名与作者提供的同版中文名安装包内容一致。百度提取码只用于下载，不是软件激活码。夸克分享口令：`/~38ce3d0XLR~:/`。
