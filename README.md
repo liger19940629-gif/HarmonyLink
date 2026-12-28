@@ -4,35 +4,41 @@
 
 [▶ 59 秒功能演示｜两部手机同时投屏，平板独立扩展桌面](https://github.com/user-attachments/assets/d268e6aa-1d7a-4e60-9fb3-8d6068fbe48a)　·　[下载 1080p 横屏原片](https://github.com/liger19940629-gif/HarmonyLink/releases/download/v4.5.0/HarmonyLink-Demo-1080p.mp4)
 
-## 独立安装版 · 4.6.0 扩展屏版
+## 选一个安装包 · Windows x64
 
-**[下载 4.6.0 完整安装包 · Windows x64 · 408.7 MiB](https://github.com/liger19940629-gif/HarmonyLink/releases/download/v4.6.0/HarmonyLink-4.6.0-Extended-Win64.exe)**　｜　[更新记录与校验文件](https://github.com/liger19940629-gif/HarmonyLink/releases/tag/v4.6.0)
+**[下载 3.10.0 轻量版 · 73.1 MiB](https://github.com/liger19940629-gif/HarmonyLink/releases/download/v3.10.0/HarmonyLink-3.10.0-Lite-Win64.exe)**　｜　**[下载 4.7.0 扩展屏版 · 408.8 MiB](https://github.com/liger19940629-gif/HarmonyLink/releases/download/v4.7.0/HarmonyLink-4.7.0-Extended-Win64.exe)**　｜　[校验文件](SHA256SUMS.txt)
 
-> **4.6.0 只需这一个 EXE。** 可同时操作最多三台兼容的鸿蒙或安卓设备，也能把电脑窗口移到平板。独立副屏需要兼容的虚拟显示驱动。仅需基础投屏的老用户仍可使用下方的 3.9.0 普通版。  
+> **两版都支持多机投屏。** 多台鸿蒙和安卓手机、平板可同时投到一台 Windows 电脑，按编号分别操作。软件不设同时投屏的台数上限，实际流畅度取决于电脑性能和连接条件。 轻量版给想在电脑上操作手机的人；扩展屏版还可以把 Windows 画面发给平板。独立副屏需要兼容的虚拟显示驱动和接收端，实际数量受显卡和驱动限制。Moonlight 仍是单屏模式。  
 > **免费下载不等于永久免费。** 初次启动当天算第 1 天，前 10 个自然日试用，第 11 天起需付费激活。已有有效的独立版授权无需重买。
 
 **从 [Microsoft Store](https://apps.microsoft.com/detail/9P548QG6P6HX) 安装的用户**请在商店库内更新，以商店实际提供的版本为准。商店购买与独立版激活不通用，请勿重复购买。独立副屏须预先具备兼容驱动和接收端。[商店版支持](https://github.com/liger19940629-gif/HarmonyLink/blob/main/STORE-SUPPORT.md)
 
-### 4.6.0 可以这样用
+### 多设备怎么加
+
+第一台出画面后，打开 **设置 → 窗口管理 → 添加设备**，勾选已授权的设备，点 **加入已选**。筛选时保留勾选，想暂停后续加入就点 **停止添加**，已经连上的不会断开。无线地址仍逐台填写，不要把同一台的 USB 和无线当成两台。
+
+设备多了，画面自动排成网格，向下滚动即可查看；窗口较宽时，可以从顶部按编号跳转。要单独摆放就点「极简」，也能「全部极简」再「全部收回」。临时隐藏不等于断开，不用的设备可在「窗口管理」断开。
+
+### 两版都能做的事
 
 - **把照片和文档分发给几台设备。** 按 `Ctrl+Alt+J` 打开「随手台」，从相册、手机文件或电脑加入内容，选好接收设备再发送。按项查看回执，只重试明确失败的项目。文档可以在电脑改副本，另存修订版回手机，不覆盖原件。
 - **从截图取字。** 按 `Ctrl+Alt+X`，先裁剪或用实色遮挡隐私，再由 Windows 在本地识别文字。请核对生成的新图，不要误发原图。相册也能按名称、日期和类型筛选。
 - **安卓首次无线配对。** 若手机提供六位配对码，可在同一可信局域网内先配对再连接。配对端口和连接端口可能不同。纯鸿蒙仍用 HDC 授权，不填安卓配对码。
 - **找出哪种连接更稳。** 先用内置样片测电脑解码；再用同一台手机、同一段动态画面，分别测 15 秒 USB、电脑热点和路由器连接。看长停顿次数和帧间隔，再决定是否试用「本次轻量绘制」或软件解码。测到的是电脑端绘制表现，不是端到端延迟。
 
-安装包已带微软 WebView2 x64 安装组件，已有可用版本就跳过。升级前先等传输完成、停止扩展屏，再从系统托盘退出旧版，直接覆盖安装即可。已装好 4.6.0 的用户不必重装。[查看新版说明](https://github.com/liger19940629-gif/HarmonyLink/releases/tag/v4.6.0)
+升级前先等传输结束、保存工作，使用副屏时请先把窗口移回主屏并停止扩展，再从托盘完全退出。两版使用同一目录，同系列直接更新即可。如从扩展屏版换到轻量版，请先备份设置并卸载原独立版，再装轻量版。4.7.0 已带微软 WebView2 x64 安装组件；3.10.0 只在缺少运行库时询问是否联网补装。已有可用运行库就会跳过。
 
 <details>
 <summary>安装前核对 SHA-256（点击展开）</summary>
 
 | 版本 | 文件内容校验值 |
 | --- | --- |
-| 3.9.0 普通版 | `3414EB9C3936C7002B33F452632A7CB7525FBF7FFA739C4D0CE696E60E8FD277` |
-| 4.6.0 扩展屏版 | `BC25943BE33BA9AB4878C6959867FF39DF196F0D602103EC759594C0E986D340` |
+| 3.10.0 轻量版 | `147ACEFA8360B0D39BF3087BF0CEC7258DB12A976793F7E6A0CEE2A6C637A24F` |
+| 4.7.0 扩展屏版 | `92CEBCF1636489DD1CDCEBFDB2B0A8BE643E2F35A6A6F207FDF091580B6239AA` |
 
 在 PowerShell 输入 `Get-FileHash -Algorithm SHA256`，加一个空格，把下载好的 EXE 拖入窗口后按回车。比对全部 64 位字符。哈希只能验证文件是否一致，不能代替数字签名；独立 EXE 未签名。不同请勿运行。
 
-[下载校验清单](SHA256SUMS.txt) · [旧普通版 3.8.3](https://github.com/liger19940629-gif/HarmonyLink/releases/tag/v3.8.3) · [上一版 4.5.0](https://github.com/liger19940629-gif/HarmonyLink/releases/tag/v4.5.0) · [旧扩展屏版 4.4.3](https://github.com/liger19940629-gif/HarmonyLink/releases/tag/v4.4.3)
+[下载校验清单](SHA256SUMS.txt) · 历史版本：[3.9.0](https://github.com/liger19940629-gif/HarmonyLink/releases/tag/v3.9.0) · [4.6.0](https://github.com/liger19940629-gif/HarmonyLink/releases/tag/v4.6.0) · [3.8.3](https://github.com/liger19940629-gif/HarmonyLink/releases/tag/v3.8.3) · [4.5.0](https://github.com/liger19940629-gif/HarmonyLink/releases/tag/v4.5.0) · [4.4.3](https://github.com/liger19940629-gif/HarmonyLink/releases/tag/v4.4.3)
 
 </details>
 
@@ -40,48 +46,49 @@
 
 [百度网盘下载](https://pan.baidu.com/s/1Pox8N7j4uK3cxpjfhChAag?pwd=1994)（提取码 1994）　｜　[夸克网盘下载](https://pan.quark.cn/s/cd01d6ff6b92)
 
-独立版一单最多 3 台电脑，普通版和扩展屏版永久授权通用。这里是 Windows 安装包和教程的发布页，不是软件源码仓库。
+独立版一单最多 3 台电脑，轻量版和扩展屏版永久授权通用。这里是 Windows 安装包和教程的发布页，不是软件源码仓库。
 
-[4.6.0 使用教程](docs/guide.md)　·　[随手台和截屏取字](docs/guide.md#new460)　·　[安卓无线配对](docs/guide.md#pair460)　·　[流畅度对照](docs/guide.md#measure460)　·　[核对 SHA-256](SHA256SUMS.txt)　·　[常见问题](docs/guide.md#faq)
+[双版本使用教程](docs/guide.md)　·　[随手台和截屏取字](docs/guide.md#new460)　·　[安卓无线配对](docs/guide.md#pair460)　·　[流畅度对照](docs/guide.md#measure460)　·　[核对 SHA-256](SHA256SUMS.txt)　·　[常见问题](docs/guide.md#faq)
 
 历史操作图解：[3.8.3 普通版](docs/3.8.3.md)　·　[4.4.3 扩展屏版](docs/4.4.3.md)　·　[旧版 PDF 手册](HarmonyLink-Guide.pdf)。其中的文件名和校验值对应旧版，升级请用页首的安装包。
 
-[普通版 GitHub 发布页](https://github.com/liger19940629-gif/HarmonyLink/releases/tag/v3.9.0)　·　[扩展屏版 GitHub 发布页](https://github.com/liger19940629-gif/HarmonyLink/releases/tag/v4.6.0)　·　[直接看平板副屏教程](docs/guide.md#display)
+[轻量版 GitHub 发布页](https://github.com/liger19940629-gif/HarmonyLink/releases/tag/v3.10.0)　·　[扩展屏版 GitHub 发布页](https://github.com/liger19940629-gif/HarmonyLink/releases/tag/v4.7.0)　·　[直接看平板副屏教程](docs/guide.md#display)
 
 ![笔记本上处理销售表格，旁边平板作为第二块 Windows 屏幕单独显示项目进度报告，场景为 AI 生成](images/office.png)
 
-**电脑做表格，平板看文档。** [4.6.0 扩展屏版](docs/guide.md#display)可以把一个 Windows 窗口送到平板，主屏继续做别的事。独立桌面需兼容的虚拟显示驱动。上图为 AI 生成的办公场景示意，并非实拍。
+**电脑做表格，平板看文档。** [4.7.0 扩展屏版](docs/guide.md#display)可以把一个 Windows 窗口送到平板，主屏继续做别的事。独立桌面需兼容的虚拟显示驱动。上图为 AI 生成的办公场景示意，并非实拍。
 
-## 完整版和原普通版的区别
+## 轻量版和扩展屏版的区别
 
 | 你的需求 | 选一个版本 | GitHub 下载 |
 | --- | --- | --- |
-| 手机 → 电脑。投屏、鼠标键盘控制、相册和文件互传 | **[3.9.0 普通版](docs/guide.md#usb)** · 66.0 MiB | [3.9.0 安装包](https://github.com/liger19940629-gif/HarmonyLink/releases/download/v3.9.0/HarmonyLink-3.9.0-Standard-Win64.exe) |
-| 手机协同、随手台、截屏取字，另支持电脑 → 平板扩展或镜像 | **[4.6.0 扩展屏版](https://github.com/liger19940629-gif/HarmonyLink/releases/tag/v4.6.0)** · 408.7 MiB | [4.6.0 安装包](https://github.com/liger19940629-gif/HarmonyLink/releases/download/v4.6.0/HarmonyLink-4.6.0-Extended-Win64.exe) |
+| 手机 → 电脑。多机投屏、键鼠控制、文件互传、随手台和截屏取字 | **[3.10.0 轻量版](https://github.com/liger19940629-gif/HarmonyLink/releases/tag/v3.10.0)** · 73.1 MiB | [3.10.0 安装包](https://github.com/liger19940629-gif/HarmonyLink/releases/download/v3.10.0/HarmonyLink-3.10.0-Lite-Win64.exe) |
+| 手机协同、随手台、截屏取字，另支持电脑 → 平板扩展或镜像 | **[4.7.0 扩展屏版](https://github.com/liger19940629-gif/HarmonyLink/releases/tag/v4.7.0)** · 408.8 MiB | [4.7.0 安装包](https://github.com/liger19940629-gif/HarmonyLink/releases/download/v4.7.0/HarmonyLink-4.7.0-Extended-Win64.exe) |
 
-本次 4.6.0 完整安装包以 GitHub 发行页为准。英文文件名与作者提供的同版中文名安装包内容一致。百度提取码只用于下载，不是软件激活码。夸克分享口令：`/~38ce3d0XLR~:/`。
+两个新版安装包以 GitHub 发行页为准。英文文件名与作者提供的同版中文名安装包内容一致。百度提取码只用于下载，不是软件激活码。夸克分享口令：`/~38ce3d0XLR~:/`。
 
-- **安装环境：** Windows 10 / 11 x64（Intel 或 AMD）、.NET Framework 4.8 或更高、WebView2。4.6.0 可按需补装随包的 WebView2，未附带 .NET Framework 和所有机型驱动。不要下载 Code ZIP 来安装。
+- **安装环境：** Windows 10 / 11 x64（Intel 或 AMD）、.NET Framework 4.8 或更高、WebView2。4.7.0 可按需补装随包的 WebView2，未附带 .NET Framework 和所有机型驱动。不要下载 Code ZIP 来安装。
 - **校验：** 安装包未做 Windows 数字签名。请先[按教程核验文件](docs/guide.md#install)。SHA-256 只证明文件一致，不代替签名；有警告先停下核实来源，不要关闭安全防护。
 - **适用范围：** 个人开发的第三方工具，非华为或小米官方产品。功能视系统、授权、网络及驱动而定。配图沿用升级前的程序界面，设备及屏幕内容为教学示例。
 
 ## 两版功能对照：先看你想把哪块屏幕放在哪里
 
-**“三台同屏”和“平板当副屏”不是同一件事。** 前者把设备自己的画面放到电脑，两个版本都可以。后者把 Windows 画面放到平板，要选 4.6.0。下表中的“支持”均以设备、授权和系统能力为前提，点击功能名可直接看步骤。
+**“多机同屏”和“平板当副屏”不是同一件事。** 前者把设备自己的画面放到电脑，两个版本都可以。后者把 Windows 画面放到平板，要选 4.7.0。下表中的“支持”均以设备、授权和系统能力为前提，点击功能名可直接看步骤。
 
-| 连接与窗口 | 3.9.0 普通版 | 4.6.0 扩展屏版 |
+| 连接与窗口 | 3.10.0 轻量版 | 4.7.0 扩展屏版 |
 | --- | --- | --- |
 | [一台手机或平板 → 电脑](docs/guide.md#usb) | 安卓 ADB / 鸿蒙 HDC | 同样支持 |
 | [三种连接方式](docs/guide.md#wireless) | USB、电脑热点、同一局域网 | 同样支持 |
 | [插线配置无线](docs/guide.md#wireless) | 自动转热点或路由器，二选一 | 同样支持 |
-| [多设备协同](docs/guide.md#more) | 最多 3 台，安卓与鸿蒙可混用 | 同样支持 |
+| [多设备协同](docs/guide.md#more) | 可批量加入，不设同屏台数上限 | 同样支持 |
+| [随手台、取字、流畅度对照](docs/guide.md#new460) | 支持，识别需相应系统语言组件 | 同样支持 |
 | [切换主手机、选择操作对象](docs/guide.md#more) | 按编号选目标，侧栏跟随 | 同样支持 |
 | [常用设备与自动同屏](docs/guide.md#remember) | 记地址、备注、辨认原机、逐台开关 | 同样支持 |
 | [极简窗口](docs/guide.md#windows) | 单台或全部，拖动、缩放、置顶 | 同样支持 |
 | [管理窗口](docs/guide.md#windows) | 隐藏、显示、收回、排开、断开 | 同样支持 |
 | [同一设备的应用分屏](docs/guide.md#split) | 最多 3 页，仅 1 页实时 | 同样支持 |
 
-| 输入、声音和日常操作 | 3.9.0 普通版 | 4.6.0 扩展屏版 |
+| 输入、声音和日常操作 | 3.10.0 轻量版 | 4.7.0 扩展屏版 |
 | --- | --- | --- |
 | [点按、长按、滑动、拖拽、滚轮](docs/guide.md#control) | 支持，需控制权限 | 同样支持 |
 | [返回、主页、多任务、通知与快捷面板](docs/guide.md#control) | 支持鼠标键和底部导航 | 同样支持 |
@@ -92,7 +99,7 @@
 | [蓝牙传音和自动播放](docs/guide.md#audio) | 蓝牙来源逐台选，纯鸿蒙用此方式 | 同样支持 |
 | [手机来电提醒](docs/guide.md#preferences) | 支持的 HDC 设备，非通话接听 | 同样支持 |
 
-| 文件、显示与维护 | 3.9.0 普通版 | 4.6.0 扩展屏版 |
+| 文件、显示与维护 | 3.10.0 轻量版 | 4.7.0 扩展屏版 |
 | --- | --- | --- |
 | [电脑 → 手机](docs/guide.md#files) | 文件、文件夹、图库接收偏好 | 同样支持 |
 | [手机 → 电脑](docs/guide.md#files) | 浏览目录、批量保存、打开接收目录 | 同样支持 |
@@ -105,15 +112,15 @@
 | [连接体检与画面自恢复](docs/guide.md#health) | 首帧、无帧时长、恢复、重新投屏 | 同样支持 |
 | [本机自检与 AI 协助](docs/guide.md#health) | 脱敏摘要、核对后执行内置操作 | 同样支持 |
 | [外观、启动、托盘、引导](docs/guide.md#preferences) | 浅色、深色、跟随系统及启动偏好 | 同样支持 |
-| [试用与永久激活](docs/guide.md#license) | 每份订单最多 3 台电脑 | 与普通版共用授权 |
+| [试用与永久激活](docs/guide.md#license) | 每份订单最多 3 台电脑 | 与轻量版共用授权 |
 
-| 电脑画面 → 平板或手机 | 3.9.0 普通版 | 4.6.0 扩展屏版 |
+| 电脑画面 → 平板或手机 | 3.10.0 轻量版 | 4.7.0 扩展屏版 |
 | --- | --- | --- |
 | [指定接收设备](docs/guide.md#assign) | 不含 | 按设备行选择，只切换指定目标 |
 | [浏览器直送](docs/guide.md#assign) | 不含 | 保持调试通道，在接收设备输入 8 位码 |
 | [独立扩展桌面](docs/guide.md#display) | 不含 | 支持，需兼容的虚拟显示驱动 |
 | [镜像主屏](docs/guide.md#display) | 不含 | 复制主屏，不需虚拟显示驱动 |
-| [多台分别扩展、扩展与镜像混用](docs/guide.md#roles) | 不含 | 最多直送 3 台，独立屏数量看硬件与驱动 |
+| [多台分别扩展、扩展与镜像混用](docs/guide.md#roles) | 不含 | 浏览器直送不设固定台数，独立屏数量看显卡、驱动和可用资源 |
 | [一台投手机、一台接收电脑画面](docs/guide.md#roles) | 不含 | 可以，逐台分配 |
 | [发送窗口、单独送回](docs/guide.md#trip) | 不含 | 仅已确认的独立屏，不适用于镜像 |
 | [单台隐藏、显示、停止、切回手机](docs/guide.md#hide) | 不含 | 每台单独处理，不必全关 |
@@ -121,7 +128,7 @@
 | [位置、帧率、分辨率适配](docs/guide.md#moon) | 不含 | Moonlight 可选左 / 右、60 / 90 / 120 档 |
 | [旧版扩展屏配置恢复](docs/guide.md#moon) | 不含 | 本机 Sunshine 配置验证后迁入 |
 
-## 从第一根线到一台电脑管三台设备
+## 从第一根数据线到多台设备同屏
 
 ![华为手机、红米手机和办公平板各自显示音乐、桌面和行程资料，三台设备一起投到电脑](images/standard.jpg)
 
@@ -131,7 +138,7 @@
 
 ![两处加号中，应当使用连接页地址旁的加号添加另一台，而不是画面左上角的加号](images/add-device.jpg)
 
-**再加一部。** 从齿轮打开上述任一连接页，点地址旁的「＋」→ 核对设备 →「同屏添加」。两台都用 USB 也走这个入口。成功后去「常用设备」给同型号手机起不同备注，逐台决定下次是否自动同屏。手动断开后，需要自己点「重连」。
+**再加设备。** 优先用「设置 → 窗口管理 → 添加设备」。也可从连接页点地址旁的「＋」，核对目标后单台加入或勾选多台。成功后在「常用设备」给同型号手机起不同备注，逐台决定下次是否自动同屏。手动断开后，需要自己点「重连」。
 
 ## 不想让几个手机窗口绑在一起？
 
@@ -139,7 +146,7 @@
 
 点设备名或画面，右边的工具就跟着切换。点 **「极简」只移出这一部**，点「全部极简」则各自排开，可分别拖动、缩放、置顶。退出用上沿的还原图标或 `Ctrl+Alt+M`；极简的「×」只收起，去「窗口管理」找回来。主窗口自动最小化后，从任务栏点开，选「全部收回」。
 
-只有一部设备？画面左上角的「＋」可以把当前应用定格，再去另一个应用。点已识别的定格页可以切回。最多保留三个页面，仅有一页实时，和三台手机一起投屏是两回事。[鼠标键位和分屏说明](docs/guide.md#split)
+只有一部设备？画面左上角的「＋」可以把当前应用定格，再去另一个应用。点已识别的定格页可以切回。最多保留三个页面，仅有一页实时，和多部手机同时投屏是两回事。[鼠标键位和分屏说明](docs/guide.md#split)
 
 ## 写一段中文，或把刚拍的照片交给另一部手机
 
@@ -159,13 +166,13 @@
 
 选中设备再开「手机声音在电脑上播放」。Android 11 及以上可尝试沿用 USB、热点或 Wi-Fi，不必先连蓝牙。纯鸿蒙使用蓝牙，Windows 要显示「已连接」而不是「已配对」，还要选对蓝牙来源。声音是从手机传给电脑，不取麦克风。部分应用不允许捕获声音。
 
-## 4.6.0 还多了哪些用法？
+## 4.7.0 扩展屏版还能做什么？
 
 ![逐台分配，办公平板显示另一份资料，会议平板同步主屏](images/workspace.jpg)
 
 **一边改表格，一边翻报告。** 先连接并授权平板。打开「分配电脑画面」，核对目标那一行，选「扩展桌面」。在平板浏览器输入该行的 8 位连接码，保留调试连接。Windows 显示设置中应多一块独立屏，平板也要确认收到画面。
 
-**需要给客户看同一页？** 选「镜像主屏」，无需虚拟显示驱动，但主屏通知也会被看到。第二台平板可以另选扩展桌面，或一台扩展、一台镜像。手机还可以继续协同。浏览器直送最多三台，按需传画面，长边上限 1920 像素、最高 20 帧/秒，不传声音，也不从平板反控电脑。独立屏需要可用的 Parsec 虚拟显示驱动。
+**需要给客户看同一页？** 选「镜像主屏」，无需虚拟显示驱动，但主屏通知也会被看到。第二台平板可以另选扩展桌面，或一台扩展、一台镜像。手机还可以继续协同。浏览器直送不设固定台数，按需传画面，长边上限 1920 像素、最高 20 帧/秒，不传声音，也不从平板反控电脑。独立屏需要可用的 Parsec 虚拟显示驱动。
 
 ![从窗口列表选择项目进度报告送到指定平板，再点送回](images/window-trip.jpg)
 
@@ -184,7 +191,10 @@
 - **状态与自检：** 分开看连接状态、首帧、帧率、码率和无帧记录。画面卡住时优先恢复本路视频；也可用「重新投屏」「重新测速」和本机自检。需要 AI 帮忙时只发你检查过的脱敏摘要，建议操作需自己核对。
 - **每天使用：** 可选浅色、深色或跟随系统；支持开机到托盘、关闭窗口时收起、手动找回新手引导和打开接收、截图目录。升级前记得在托盘完全退出。
 
-## 这次更新了什么
+## 本次多机更新
+
+- 取消手机、平板同屏的固定台数上限，设备列表和常用设备不再只取前一批。支持一次选多台，再按顺序加入。
+- 多机画面按窗口排布；不再为每台已嵌入主窗口的设备常驻一个备用浏览器窗口。
 
 - 多台手机同时在线时，合并同时发生的重复设备查询，减少空闲轮询。一台手机探测较慢时，其余窗口仍可读取已有状态。
 - 切设备、断开或关闭窗口后，丢弃旧连接迟到的结果。亮屏操作和鸿蒙来电提醒跟随当前设备。
@@ -200,6 +210,6 @@
 
 普通投屏涉及 [scrcpy](https://github.com/Genymobile/scrcpy)、[ADB](https://developer.android.com/tools/adb)、[OpenHarmony HDC](https://github.com/openharmony/developtools_hdc) 等组件。包内保留相应说明、运行库许可和 NOTICE 文件。
 
-4.6.0 的扩展屏另涉及 [Parsec 虚拟显示驱动](https://support.parsec.app/hc/en-us/articles/32381178803604-VDD-Overview-Prerequisites-and-Installation)、[Sunshine v2026.914.233613 发布与源码](https://github.com/SunshineStream/Sunshine/releases/tag/v2026.914.233613) 和 [Moonlight V+ 12.16 发布与源码](https://github.com/qiin2333/moonlight-vplus/releases/tag/v12.16)。安卓和鸿蒙接收端安装方式不同，按应用提示选择。
+4.7.0 的扩展屏另涉及 [Parsec 虚拟显示驱动](https://support.parsec.app/hc/en-us/articles/32381178803604-VDD-Overview-Prerequisites-and-Installation)、[Sunshine v2026.914.233613 发布与源码](https://github.com/SunshineStream/Sunshine/releases/tag/v2026.914.233613) 和 [Moonlight V+ 12.16 发布与源码](https://github.com/qiin2333/moonlight-vplus/releases/tag/v12.16)。安卓和鸿蒙接收端安装方式不同，按应用提示选择。
 
 这是作者维护的 Windows 软件下载与使用说明页，不是源码仓库。第三方组件按各自许可提供。
