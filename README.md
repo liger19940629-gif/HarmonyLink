@@ -4,14 +4,23 @@
 
 [▶ 59 秒功能演示｜两部手机同时投屏，平板独立扩展桌面](https://github.com/user-attachments/assets/d268e6aa-1d7a-4e60-9fb3-8d6068fbe48a)　·　[下载 1080p 横屏原片](https://github.com/liger19940629-gif/HarmonyLink/releases/download/v4.5.0/HarmonyLink-Demo-1080p.mp4)
 
-## 独立安装版 · 3.9.0 / 4.5.0
+## 独立安装版 · 4.6.0 扩展屏版
 
-**[下载普通版 3.9.0 · 手机投屏](https://github.com/liger19940629-gif/HarmonyLink/releases/download/v3.9.0/HarmonyLink-3.9.0-Standard-Win64.exe)**　｜　**[下载扩展屏版 4.5.0 · 含平板副屏](https://github.com/liger19940629-gif/HarmonyLink/releases/download/v4.5.0/HarmonyLink-4.5.0-Extended-Win64.exe)**
+**[下载 4.6.0 完整安装包 · Windows x64 · 408.7 MiB](https://github.com/liger19940629-gif/HarmonyLink/releases/download/v4.6.0/HarmonyLink-4.6.0-Extended-Win64.exe)**　｜　[更新记录与校验文件](https://github.com/liger19940629-gif/HarmonyLink/releases/tag/v4.6.0)
 
-> **只装一个。** 两版都能混连华为和安卓设备，最多三台同屏。想让电脑主屏写文档、旁边的平板单独显示另一份资料，请装 4.5.0；独立副屏需要兼容的虚拟显示驱动。  
+> **4.6.0 只需这一个 EXE。** 可同时操作最多三台兼容的鸿蒙或安卓设备，也能把电脑窗口移到平板。独立副屏需要兼容的虚拟显示驱动。仅需基础投屏的老用户仍可使用下方的 3.9.0 普通版。  
 > **免费下载不等于永久免费。** 初次启动当天算第 1 天，前 10 个自然日试用，第 11 天起需付费激活。已有有效的独立版授权无需重买。
 
-这次保留熟悉的界面和连接步骤，让 Rust 处理视频帧收发、多设备独立排队、缓冲复用及文件搬运；同时保留兼容处理路径。两个版本分别完成三路视频 30 分钟的本机回放测试。这是合成数据测试，不代表具体手机的实际延迟。详见 [3.9.0 更新记录](https://github.com/liger19940629-gif/HarmonyLink/releases/tag/v3.9.0) 和 [4.5.0 更新记录](https://github.com/liger19940629-gif/HarmonyLink/releases/tag/v4.5.0)。
+**从 [Microsoft Store](https://apps.microsoft.com/detail/9P548QG6P6HX) 安装的用户**请在商店库内更新，以商店实际提供的版本为准。商店购买与独立版激活不通用，请勿重复购买。独立副屏须预先具备兼容驱动和接收端。[商店版支持](https://github.com/liger19940629-gif/HarmonyLink/blob/main/STORE-SUPPORT.md)
+
+### 4.6.0 可以这样用
+
+- **把照片和文档分发给几台设备。** 按 `Ctrl+Alt+J` 打开「随手台」，从相册、手机文件或电脑加入内容，选好接收设备再发送。按项查看回执，只重试明确失败的项目。文档可以在电脑改副本，另存修订版回手机，不覆盖原件。
+- **从截图取字。** 按 `Ctrl+Alt+X`，先裁剪或用实色遮挡隐私，再由 Windows 在本地识别文字。请核对生成的新图，不要误发原图。相册也能按名称、日期和类型筛选。
+- **安卓首次无线配对。** 若手机提供六位配对码，可在同一可信局域网内先配对再连接。配对端口和连接端口可能不同。纯鸿蒙仍用 HDC 授权，不填安卓配对码。
+- **找出哪种连接更稳。** 先用内置样片测电脑解码；再用同一台手机、同一段动态画面，分别测 15 秒 USB、电脑热点和路由器连接。看长停顿次数和帧间隔，再决定是否试用「本次轻量绘制」或软件解码。测到的是电脑端绘制表现，不是端到端延迟。
+
+安装包已带微软 WebView2 x64 安装组件，已有可用版本就跳过。升级前先等传输完成、停止扩展屏，再从系统托盘退出旧版，直接覆盖安装即可。已装好 4.6.0 的用户不必重装。[查看新版说明](https://github.com/liger19940629-gif/HarmonyLink/releases/tag/v4.6.0)
 
 <details>
 <summary>安装前核对 SHA-256（点击展开）</summary>
@@ -19,46 +28,46 @@
 | 版本 | 文件内容校验值 |
 | --- | --- |
 | 3.9.0 普通版 | `3414EB9C3936C7002B33F452632A7CB7525FBF7FFA739C4D0CE696E60E8FD277` |
-| 4.5.0 扩展屏版 | `633B8C3446293D4A6348B68ED739A2104F24F56AEDDE8AE93A0E9C4F7A3A0A37` |
+| 4.6.0 扩展屏版 | `BC25943BE33BA9AB4878C6959867FF39DF196F0D602103EC759594C0E986D340` |
 
 在 PowerShell 输入 `Get-FileHash -Algorithm SHA256`，加一个空格，把下载好的 EXE 拖入窗口后按回车。比对全部 64 位字符。哈希只能验证文件是否一致，不能代替数字签名；独立 EXE 未签名。不同请勿运行。
 
-[下载校验清单](SHA256SUMS.txt) · [旧普通版 3.8.3](https://github.com/liger19940629-gif/HarmonyLink/releases/tag/v3.8.3) · [旧扩展屏版 4.4.3](https://github.com/liger19940629-gif/HarmonyLink/releases/tag/v4.4.3)
+[下载校验清单](SHA256SUMS.txt) · [旧普通版 3.8.3](https://github.com/liger19940629-gif/HarmonyLink/releases/tag/v3.8.3) · [上一版 4.5.0](https://github.com/liger19940629-gif/HarmonyLink/releases/tag/v4.5.0) · [旧扩展屏版 4.4.3](https://github.com/liger19940629-gif/HarmonyLink/releases/tag/v4.4.3)
 
 </details>
 
-**阅读提示：** 图解与 PDF 沿用 3.8.3 / 4.4.3 的界面示例，操作步骤仍适用。新版文件名、哈希及下载地址以上面和各自的发布页为准。网盘里请核对实际版本后再下载。
+**阅读提示：** 演示和图解沿用早期版本，展示投屏与副屏操作。下载地址、版本与校验值请以上方及对应发行页为准。网盘可能保留旧版，请先核对文件名。
 
 [百度网盘下载](https://pan.baidu.com/s/1Pox8N7j4uK3cxpjfhChAag?pwd=1994)（提取码 1994）　｜　[夸克网盘下载](https://pan.quark.cn/s/cd01d6ff6b92)
 
-独立版一单最多 3 台电脑，普通版和扩展屏版永久授权通用。这里发布 Windows 安装包的下载入口与教程，不是软件源码仓库。
+独立版一单最多 3 台电脑，普通版和扩展屏版永久授权通用。这里是 Windows 安装包和教程的发布页，不是软件源码仓库。
 
 [普通版操作图解](docs/3.8.3.md)　·　[扩展屏版操作图解](docs/4.4.3.md)　·　[从零开始连接](docs/guide.md)　·　[下载 PDF 手册](HarmonyLink-Guide.pdf)　·　[核对 SHA-256](SHA256SUMS.txt)　·　[常见问题](docs/guide.md#faq)
 
-[普通版 GitHub 发布页](https://github.com/liger19940629-gif/HarmonyLink/releases/tag/v3.9.0)　·　[扩展屏版 GitHub 发布页](https://github.com/liger19940629-gif/HarmonyLink/releases/tag/v4.5.0)　·　[直接看平板副屏教程](docs/guide.md#display)
+[普通版 GitHub 发布页](https://github.com/liger19940629-gif/HarmonyLink/releases/tag/v3.9.0)　·　[扩展屏版 GitHub 发布页](https://github.com/liger19940629-gif/HarmonyLink/releases/tag/v4.6.0)　·　[直接看平板副屏教程](docs/guide.md#display)
 
 ![笔记本上处理销售表格，旁边平板作为第二块 Windows 屏幕单独显示项目进度报告，场景为 AI 生成](images/office.png)
 
-**电脑做表格，平板看文档。** [4.5.0 扩展屏版](docs/guide.md#display)可以把一个 Windows 窗口送到平板，主屏继续做别的事。独立桌面需兼容的虚拟显示驱动。上图为 AI 生成的办公场景示意，并非实拍。
+**电脑做表格，平板看文档。** [4.6.0 扩展屏版](docs/guide.md#display)可以把一个 Windows 窗口送到平板，主屏继续做别的事。独立桌面需兼容的虚拟显示驱动。上图为 AI 生成的办公场景示意，并非实拍。
 
-## 我该下哪个？
+## 完整版和原普通版的区别
 
 | 你的需求 | 选一个版本 | GitHub 下载 |
 | --- | --- | --- |
 | 手机 → 电脑。投屏、鼠标键盘控制、相册和文件互传 | **[3.9.0 普通版](docs/3.8.3.md)** · 66.0 MiB | [3.9.0 安装包](https://github.com/liger19940629-gif/HarmonyLink/releases/download/v3.9.0/HarmonyLink-3.9.0-Standard-Win64.exe) |
-| 包含普通版功能，另支持电脑 → 平板，扩展桌面或镜像主屏 | **[4.5.0 扩展屏版](docs/4.4.3.md)** · 121.4 MiB | [4.5.0 安装包](https://github.com/liger19940629-gif/HarmonyLink/releases/download/v4.5.0/HarmonyLink-4.5.0-Extended-Win64.exe) |
+| 手机协同、随手台、截屏取字，另支持电脑 → 平板扩展或镜像 | **[4.6.0 扩展屏版](https://github.com/liger19940629-gif/HarmonyLink/releases/tag/v4.6.0)** · 408.7 MiB | [4.6.0 安装包](https://github.com/liger19940629-gif/HarmonyLink/releases/download/v4.6.0/HarmonyLink-4.6.0-Extended-Win64.exe) |
 
-作者通常最先更新上面的两个网盘。也可以选表中的 GitHub 附件，和对应的中文名安装包内容一致。 百度提取码只用于下载，不是软件激活码。夸克分享口令：`/~38ce3d0XLR~:/`。
+本次 4.6.0 完整安装包以 GitHub 发行页为准。英文文件名与作者提供的同版中文名安装包内容一致。百度提取码只用于下载，不是软件激活码。夸克分享口令：`/~38ce3d0XLR~:/`。
 
-- **安装环境：** 64 位 Windows 10 / 11、.NET Framework 4.8 或更高版本、WebView2。两版装在同一位置，装其中一个即可。升级前先停止扩展屏，等待文件传完并完全退出旧版。不要下载 Code ZIP 来安装。
+- **安装环境：** Windows 10 / 11 x64（Intel 或 AMD）、.NET Framework 4.8 或更高、WebView2。4.6.0 可按需补装随包的 WebView2，未附带 .NET Framework 和所有机型驱动。不要下载 Code ZIP 来安装。
 - **校验：** 安装包未做 Windows 数字签名。请先[按教程核验文件](docs/guide.md#install)。SHA-256 只证明文件一致，不代替签名；有警告先停下核实来源，不要关闭安全防护。
 - **适用范围：** 个人开发的第三方工具，非华为或小米官方产品。功能视系统、授权、网络及驱动而定。配图沿用升级前的程序界面，设备及屏幕内容为教学示例。
 
 ## 两版功能对照：先看你想把哪块屏幕放在哪里
 
-**“三台同屏”和“平板当副屏”不是同一件事。** 前者把设备自己的画面放到电脑，两个版本都可以。后者把 Windows 画面放到平板，要选 4.5.0。下表中的“支持”均以设备、授权和系统能力为前提，点击功能名可直接看步骤。
+**“三台同屏”和“平板当副屏”不是同一件事。** 前者把设备自己的画面放到电脑，两个版本都可以。后者把 Windows 画面放到平板，要选 4.6.0。下表中的“支持”均以设备、授权和系统能力为前提，点击功能名可直接看步骤。
 
-| 连接与窗口 | 3.9.0 普通版 | 4.5.0 扩展屏版 |
+| 连接与窗口 | 3.9.0 普通版 | 4.6.0 扩展屏版 |
 | --- | --- | --- |
 | [一台手机或平板 → 电脑](docs/guide.md#usb) | 安卓 ADB / 鸿蒙 HDC | 同样支持 |
 | [三种连接方式](docs/guide.md#wireless) | USB、电脑热点、同一局域网 | 同样支持 |
@@ -70,7 +79,7 @@
 | [管理窗口](docs/guide.md#windows) | 隐藏、显示、收回、排开、断开 | 同样支持 |
 | [同一设备的应用分屏](docs/guide.md#split) | 最多 3 页，仅 1 页实时 | 同样支持 |
 
-| 输入、声音和日常操作 | 3.9.0 普通版 | 4.5.0 扩展屏版 |
+| 输入、声音和日常操作 | 3.9.0 普通版 | 4.6.0 扩展屏版 |
 | --- | --- | --- |
 | [点按、长按、滑动、拖拽、滚轮](docs/guide.md#control) | 支持，需控制权限 | 同样支持 |
 | [返回、主页、多任务、通知与快捷面板](docs/guide.md#control) | 支持鼠标键和底部导航 | 同样支持 |
@@ -81,7 +90,7 @@
 | [蓝牙传音和自动播放](docs/guide.md#audio) | 蓝牙来源逐台选，纯鸿蒙用此方式 | 同样支持 |
 | [手机来电提醒](docs/guide.md#preferences) | 支持的 HDC 设备，非通话接听 | 同样支持 |
 
-| 文件、显示与维护 | 3.9.0 普通版 | 4.5.0 扩展屏版 |
+| 文件、显示与维护 | 3.9.0 普通版 | 4.6.0 扩展屏版 |
 | --- | --- | --- |
 | [电脑 → 手机](docs/guide.md#files) | 文件、文件夹、图库接收偏好 | 同样支持 |
 | [手机 → 电脑](docs/guide.md#files) | 浏览目录、批量保存、打开接收目录 | 同样支持 |
@@ -96,7 +105,7 @@
 | [外观、启动、托盘、引导](docs/guide.md#preferences) | 浅色、深色、跟随系统及启动偏好 | 同样支持 |
 | [试用与永久激活](docs/guide.md#license) | 每份订单最多 3 台电脑 | 与普通版共用授权 |
 
-| 电脑画面 → 平板或手机 | 3.9.0 普通版 | 4.5.0 扩展屏版 |
+| 电脑画面 → 平板或手机 | 3.9.0 普通版 | 4.6.0 扩展屏版 |
 | --- | --- | --- |
 | [指定接收设备](docs/guide.md#assign) | 不含 | 按设备行选择，只切换指定目标 |
 | [浏览器直送](docs/guide.md#assign) | 不含 | 保持调试通道，在接收设备输入 8 位码 |
@@ -116,7 +125,7 @@
 
 **先连一台。** 手机解锁，进入「设置 → 关于手机」，连续点版本号约 7～10 次，开启开发者选项与 USB 调试。接一根能传数据的线，在手机上只允许你信任的电脑。等手机桌面在电脑上随着操作变化，再测试左键按住横向拖动。只用 USB 不必开无线调试。
 
-**想拔线？** 用「热点直连」让电脑开热点，手机加入；或选「路由器中转连接」让两端在同一可信局域网。插线可自动读取地址；手填的是手机的无线调试 IP 和连接端口，不是配对端口。确认无线连上原机再拔线。[两种无线的完整操作](docs/guide.md#wireless)
+**已用 USB 连上，想拔线？** 用「热点直连」让电脑开热点，手机加入；或选「路由器中转连接」让两端在同一可信局域网。插线可自动读取地址；手填连接地址时用手机的无线调试 IP 和连接端口，不是配对端口。确认无线连上原机再拔线。[两种无线的完整操作](docs/guide.md#wireless)
 
 ![两处加号中，应当使用连接页地址旁的加号添加另一台，而不是画面左上角的加号](images/add-device.jpg)
 
@@ -148,7 +157,7 @@
 
 选中设备再开「手机声音在电脑上播放」。Android 11 及以上可尝试沿用 USB、热点或 Wi-Fi，不必先连蓝牙。纯鸿蒙使用蓝牙，Windows 要显示「已连接」而不是「已配对」，还要选对蓝牙来源。声音是从手机传给电脑，不取麦克风。部分应用不允许捕获声音。
 
-## 4.5.0 还多了哪些用法？
+## 4.6.0 还多了哪些用法？
 
 ![逐台分配，办公平板显示另一份资料，会议平板同步主屏](images/workspace.jpg)
 
@@ -189,6 +198,6 @@
 
 普通投屏涉及 [scrcpy](https://github.com/Genymobile/scrcpy)、[ADB](https://developer.android.com/tools/adb)、[OpenHarmony HDC](https://github.com/openharmony/developtools_hdc) 等组件。包内保留相应说明、运行库许可和 NOTICE 文件。
 
-4.5.0 的扩展屏另涉及 [Parsec 虚拟显示驱动](https://support.parsec.app/hc/en-us/articles/32381178803604-VDD-Overview-Prerequisites-and-Installation)、[Sunshine v2026.914.233613 发布与源码](https://github.com/SunshineStream/Sunshine/releases/tag/v2026.914.233613) 和 [Moonlight V+ 12.16 发布与源码](https://github.com/qiin2333/moonlight-vplus/releases/tag/v12.16)。安卓和鸿蒙接收端安装方式不同，按应用提示选择。
+4.6.0 的扩展屏另涉及 [Parsec 虚拟显示驱动](https://support.parsec.app/hc/en-us/articles/32381178803604-VDD-Overview-Prerequisites-and-Installation)、[Sunshine v2026.914.233613 发布与源码](https://github.com/SunshineStream/Sunshine/releases/tag/v2026.914.233613) 和 [Moonlight V+ 12.16 发布与源码](https://github.com/qiin2333/moonlight-vplus/releases/tag/v12.16)。安卓和鸿蒙接收端安装方式不同，按应用提示选择。
 
 这是作者维护的 Windows 软件下载与使用说明页，不是源码仓库。第三方组件按各自许可提供。
