@@ -1,6 +1,6 @@
 # HarmonyLink/安卓 平板副屏与多屏协同｜商店版隐私说明
 
-**开发者：LiGer · Microsoft Store 版 4.5.0 · 2026-12-22**  
+**开发者：LiGer · Microsoft Store 版 4.5.x / 4.6.0 · 2026-12-28**  
 适用于从 Microsoft Store 安装的 Windows 桌面应用。独立安装版的授权和数据目录不同。本文不代表华为、Google、微软或设备厂商。
 
 **先看这三点：** 只连接自己有权控制的设备。投屏会显示通知和屏幕上的私人内容，镜像电脑则会反向显示电脑画面。跨设备复制、文件传输和声音转发可能把内容带到另一台设备，使用前请核对投屏编号、设备备注和接收方。
@@ -15,6 +15,15 @@
 | 声音、提醒、亮屏与调暗 | 选择播放的设备音频、来电或设备提示、亮度值、触摸活动状态、系统界面状态 | 仅在相关功能启用且设备支持时使用。声音转发用于电脑播放；亮度兼容模式可能展开手机控制中心并暂时处理其画面，检测实体操作用于判断空闲。 |
 | 电脑镜像及独立副屏 | 所选显示器画面、窗口标题与位置、显示拓扑、接收端地址和连接信息 | 将电脑画面传给指定接收设备，管理本应用创建的扩展画面。选择第三方接收或串流工具时，该工具也会处理对应数据。 |
 | 许可与故障排查 | 本地试用时间、商品与授权状态、必要的运行日志 | 由 Microsoft Store 处理登录、付款、许可和恢复购买。应用读取许可结果和商店提供的价格，不需要你把密码、支付卡号或验证码发给开发者。 |
+
+电脑可用本机 Windows 标识（MachineGuid，读取失败时使用计算机名）生成截短的摘要，区分这台电脑上的连接配置。它不用于向 Microsoft Store 请求扣款。
+
+### 4.6.0 的新增操作
+
+- **安卓首次配对**：确认设备后，应用把临时配对地址和六位码交给本机 ADB，完成与手机的无线调试配对。应用不把六位码作为设置保存。设备上的信任关系可能继续生效，关闭应用不会自动撤销。
+- **随手台和修订版**：按你的操作读取所选文件、照片、粘贴内容或输入的文字，可在本机临时目录中生成副本和处理结果。核对目标再发送。应用完全退出时会尝试清理暂存；留在托盘不是退出。异常退出或文件被占用时可能残留。已存到其他位置、用其他应用打开或传到接收端的副本不会一同清除。
+- **取字与遮挡**：在本机处理所选图片或截图，调用 Windows 的本地文字识别组件。遮挡只作用于处理后的图片，不改原件。识别结果可由你复制或发送。请先核对遮挡边缘、文字和接收设备，留意其他剪贴板同步软件。
+- **流畅度对照**：样片自检和画面帧间隔计算在电脑上进行。当前窗口可保留最近的对照记录，复制报告或联系支持是单独的操作。分享前请自行检查、去除个人信息。
 
 ## 数据在哪里、保存多久
 
@@ -34,4 +43,4 @@
 
 ---
 
-**English summary.** This third-party Windows utility links authorized devices. It processes device and network identifiers, display streams and controls, and optionally clipboard text, playback audio, files, notifications and display state. Local settings, caches and logs may persist; copies you save can remain outside the application. Use a trusted network, disable sharing and revoke debugging permissions when done. Microsoft handles Store licensing and purchases. See [support](STORE-SUPPORT.md) for controls and privacy inquiries; do not post private data.
+**English summary.** This third-party Windows utility links authorized devices. It processes device and network identifiers, display streams and controls, and optionally clipboard text, playback audio, files, notifications and display state. Local settings, caches and logs may persist; copies you save can remain outside the application. Use a trusted network, disable sharing and revoke debugging permissions when done. Pairing codes go to the local debugging tool. In 4.6.0, the shelf may stage temporary copies locally; cleanup on full exit is best effort. Screenshot recognition and frame timing analysis run on the PC. Microsoft handles Store licensing and purchases. See [support](STORE-SUPPORT.md) for controls and privacy inquiries; do not post private data.
